@@ -1,8 +1,8 @@
 # CityPulse: Smart City Network Planner
 
 **Course:** Data Structures Lab (CS 216L)  
-**Name:** [Your Name]  
-**Roll No:** [Your Roll Number]  
+**Name:** Zimal Yousuf
+**Roll No:** 27
 **Language:** Java
 
 ## Description
