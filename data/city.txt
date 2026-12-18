@@ -1,0 +1,46 @@
+17 28
+PIMS_Hospital H
+Shifa_Hospital H
+Polyclinic_Hospital H
+F6_Markaz N
+F7_Markaz N
+F8_Markaz N
+G9_Sector N
+G10_Sector N
+G11_Sector N
+I8_Markaz N
+Blue_Area N
+Centaurus_Mall N
+Faisal_Mosque N
+QAU_University N
+NUST_University N
+Airport N
+Zero_Point N
+PIMS_Hospital G9_Sector 2.5
+PIMS_Hospital G10_Sector 3.1
+PIMS_Hospital Zero_Point 4.2
+Shifa_Hospital I8_Markaz 2.0
+Shifa_Hospital G11_Sector 3.4
+Shifa_Hospital NUST_University 6.5
+Polyclinic_Hospital Blue_Area 1.8
+Polyclinic_Hospital F6_Markaz 2.2
+F6_Markaz F7_Markaz 1.6
+F7_Markaz F8_Markaz 1.9
+F6_Markaz Blue_Area 2.6
+Blue_Area Centaurus_Mall 1.4
+Blue_Area Zero_Point 3.3
+Centaurus_Mall F7_Markaz 2.1
+Centaurus_Mall Faisal_Mosque 5.0
+Faisal_Mosque F8_Markaz 4.1
+F8_Markaz G9_Sector 3.0
+G9_Sector G10_Sector 1.7
+G10_Sector G11_Sector 2.3
+G11_Sector I8_Markaz 2.8
+G9_Sector QAU_University 5.2
+QAU_University F6_Markaz 3.9
+QAU_University Faisal_Mosque 6.0
+I8_Markaz Zero_Point 3.7
+Zero_Point Airport 12.5
+Airport NUST_University 9.0
+NUST_University G11_Sector 7.2
+Airport Faisal_Mosque 14.0
